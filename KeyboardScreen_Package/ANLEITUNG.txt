@@ -1,0 +1,110 @@
+# KeyboardScreen v2.0 - Komplettes Paket
+
+## 📦 Zwei separate Anwendungen:
+
+### 🖥️ KeyboardScreen.exe (11.8 MB)
+**Hauptanwendung - Transparentes Overlay**
+- ✅ Zeigt Shortcuts in transparentem 3x4 Grid
+- ✅ 3 Radio-Button Gruppen (1, 2, 3)
+- ✅ Rechtsklick öffnet Edit-Mode
+- ✅ Drag & Drop Fenster-Resize
+- ✅ Immer im Vordergrund
+- ✅ Doppelklick zum Beenden
+
+### ⚙️ Edit.exe (11.8 MB)
+**Standalone Editor - Nur Bearbeitung**
+- ✅ Reines Edit-Interface ohne Overlay
+- ✅ Vollständiges Symbol-Panel (200+ Symbole)
+- ✅ Drag & Drop Symbole auf Buttons
+- ✅ 6 Symbol-Kategorien
+- ✅ Professional Templates
+- ✅ Kann unabhängig gestartet werden
+
+## 🎯 Verwendung:
+
+### 🚀 Normale Nutzung:
+1. **Start**: `KeyboardScreen.exe` (Hauptanwendung)
+2. **Bearbeiten**: Rechtsklick auf Button → Edit-Mode öffnet sich
+3. **Fertig**: Änderungen werden automatisch gespeichert
+
+### 🔧 Nur Bearbeitung:
+1. **Start**: `Edit.exe` (Standalone Editor)
+2. **Bearbeiten**: Direkt alle Shortcuts konfigurieren
+3. **Fertig**: Schließen und `KeyboardScreen.exe` starten
+
+## 📁 Benötigte Dateien:
+- `KeyboardScreen.exe` - Hauptanwendung
+- `Edit.exe` - Standalone Editor
+- `EditTaste.py` - Benötigt für Edit.exe Funktionalität
+- `keyboard_config.json` - Shared Konfiguration
+- `README.txt` - Diese Anleitung
+
+## 🎨 Vordefinierte Shortcuts:
+
+### Gruppe 1 - Media & Tools:
+▶️ Play | ⏸️ Pause | ⏹️ Stop | ⏭️ Next
+💾 Save | 📂 Open | 📋 Copy | ✂️ Cut
+🔧 Settings | 🔍 Search | 🎛️ Mix | 🔀 Merge
+
+### Gruppe 2 - Navigation & Edit:
+⬆️ Up | ⬇️ Down | ⬅️ Left | ➡️ Right
+🏠 Home | 🔄 Refresh | 📏 Measure | 🎨 Color
+✏️ Edit | 📐 Ruler | 🔗 Link | ⚗️ Composite
+
+### Gruppe 3 - Quality & Professional:
+HD Quality | 4K Quality | 60fps | 120fps
+RAW Format | PNG Format | 🎬 Video Mix | 🔉 Audio Mix
+🎚️ Fader | ⚖️ Balance | ⭐ Master | 🎪 Multi Mix
+
+## 🎛️ Symbol-Kategorien:
+- 🎬 **Media**: Play, Pause, Stop, Record, Volume
+- 📁 **Files**: Save, Open, Copy, Cut, Delete
+- ⬅️ **Navigation**: Arrows, Home, Back, Refresh
+- ⚙️ **Tools**: Settings, Search, Edit, Draw
+- 🎯 **Quality**: HD, 4K, 60fps, RAW, PNG
+- 🎛️ **Mix/Merge**: Console, Blend, Fader, Balance
+
+## 🎬 Professional Templates:
+- **After Effects**: Video-Editing Workflow
+- **Nuke**: Compositing Pipeline
+- **Unreal Engine**: Game Development
+- **3ds Max**: 3D Modeling & Animation
+
+## 💾 Installation:
+**Komplett Portable!**
+- Keine Installation erforderlich
+- Kopiere ganzen Ordner wohin du willst
+- Läuft von USB-Stick
+- Keine Admin-Rechte nötig
+
+## 🔄 Workflow-Empfehlungen:
+
+### 🎮 Gaming:
+1. Konfiguriere Spiel-Hotkeys in Edit.exe
+2. Starte KeyboardScreen.exe während Gaming
+3. Shortcuts immer sichtbar im Overlay
+
+### 🎬 Video-Editing:
+1. Lade After Effects Template in Edit.exe
+2. Anpassen an deine Shortcuts
+3. KeyboardScreen.exe als Overlay während Editing
+
+### 🎵 Music Production:
+1. Konfiguriere DAW-Shortcuts (Cubase, FL Studio)
+2. Mix-Symbole für Audio-Routing
+3. Overlay während Recording/Mixing
+
+### 👨‍💻 Development:
+1. IDE-Shortcuts und Git-Commands
+2. Debugging-Tools Shortcuts
+3. Overlay während Coding
+
+## 🚀 Pro-Tipps:
+- **Desktop-Shortcuts**: Für beide .exe Dateien erstellen
+- **Hotkey-Start**: Über AutoHotkey/PowerToys konfigurieren
+- **Backup**: keyboard_config.json regelmäßig sichern
+- **Sharing**: Ganzen Ordner teilen für Team-Setups
+
+---
+**KeyboardScreen v2.0** - Maximum Productivity für Professionals
+Portable • Lightweight • Feature-Complete

@@ -1,0 +1,118 @@
+# 🚀 KeyboardScreen - Portable Package
+
+## 📦 VOLLSTÄNDIG PORTABLE!
+
+**✅ Du kannst diesen ganzen Ordner überall hin kopieren:**
+- Auf andere Computer
+- Auf USB-Stick
+- Ins Netzwerk
+- Auf externe Festplatte
+- In Cloud-Speicher (Dropbox, OneDrive, etc.)
+
+## 📁 Inhalt dieses Ordners:
+
+### 🖥️ Anwendungen (beide vollständig eigenständig):
+- **KeyboardScreen.exe** (11.8 MB) - Transparentes Overlay
+- **Edit.exe** (11.8 MB) - Standalone Editor
+
+### 📄 Unterstützende Dateien:
+- **EditTaste.py** - Für Edit.exe (automatisch verwendet)
+- **keyboard_config.json** - Deine Shortcuts (editierbar)
+- **ANLEITUNG.txt** - Vollständige Dokumentation
+- **README.txt** - Schnellstart-Guide
+
+## 🎯 Portable Features:
+
+### ✅ Keine Installation:
+- Einfach .exe Dateien doppelklicken
+- Keine Registry-Einträge
+- Keine Admin-Rechte erforderlich
+- Keine Python-Installation nötig
+
+### ✅ Einstellungen bleiben erhalten:
+- `keyboard_config.json` speichert alle Shortcuts
+- Beim Kopieren gehen keine Einstellungen verloren
+- Perfekt für Team-Setups
+
+### ✅ Systemkompatibilität:
+- Windows 10/11
+- 32-bit und 64-bit
+- Läuft auf jedem Windows-PC
+
+## 🚀 Verwendung:
+
+### 📋 Täglich nutzen:
+1. **Starte**: `KeyboardScreen.exe`
+2. **Shortcuts verwenden**: Transparentes Overlay
+3. **Bearbeiten**: Rechtsklick → Edit-Mode
+
+### ⚙️ Nur konfigurieren:
+1. **Starte**: `Edit.exe`
+2. **Symbole hinzufügen**: Drag & Drop
+3. **Templates laden**: Professional Presets
+4. **Fertig**: Automatisch gespeichert
+
+## 💾 Backup & Sharing:
+
+### 🔄 Backup erstellen:
+- Ganzen Ordner kopieren/zippen
+- `keyboard_config.json` einzeln sichern
+
+### 👥 Team-Setup:
+1. Konfiguriere in `Edit.exe`
+2. Kopiere ganzen Ordner
+3. Verteile an Team-Mitglieder
+4. Jeder hat identische Shortcuts
+
+### 📤 Weitergeben:
+- Ordner zippen und versenden
+- Auf Netzlaufwerk bereitstellen
+- USB-Stick mit vorkonfigurierten Shortcuts
+
+## 🎬 Professionelle Nutzung:
+
+### 🎥 Video-Studios:
+- After Effects Shortcuts
+- Premiere Pro Shortcuts
+- DaVinci Resolve Shortcuts
+
+### 🎮 Gaming-Teams:
+- Spiel-spezifische Hotkeys
+- Streaming-Software Shortcuts
+- Discord/TeamSpeak Commands
+
+### 👨‍💻 Development-Teams:
+- IDE Shortcuts (VS Code, IntelliJ)
+- Git Commands
+- Build/Deploy Shortcuts
+
+### 🎵 Music-Production:
+- DAW Shortcuts (Cubase, FL Studio, Logic)
+- Plugin-Controls
+- Mix/Master Commands
+
+## 💡 Pro-Tipps:
+
+### 🔧 Anpassung:
+- `keyboard_config.json` mit Texteditor bearbeitbar
+- Templates als Basis verwenden
+- Symbole kategorisch organisieren
+
+### 🚀 Workflow:
+- Desktop-Shortcuts für beide .exe erstellen
+- Autostart für tägliche Nutzung
+- USB-Version für mobile Arbeit
+
+### 📊 Monitoring:
+- Shortcuts nach Häufigkeit sortieren
+- Gruppe 1: Meistgenutzt
+- Gruppe 2: Sekundär
+- Gruppe 3: Spezial-Tools
+
+---
+**🏆 KeyboardScreen ist jetzt vollständig portable!**
+
+**Kopiere diesen Ordner wohin du willst - es funktioniert überall! 🌟**
+
+---
+Version 2.0 | Portable Edition | Professional Ready
